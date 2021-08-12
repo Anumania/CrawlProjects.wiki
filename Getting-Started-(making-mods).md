@@ -15,13 +15,16 @@ Right click "references" on the right bar and select "Add Reference"
 hit browse and add references to
 from /BepInEx/core/:
     BepInEx.dll 
+
 from /BepInEx/plugins/CrawlAPI/:
     CrawlAPI.dll
     MMHOOK_Assembly-CSharp.dll
+
 from /Crawl_Data/Managed/:
     Assembly-CSharp.dll
     UnityEngine.dll
     ex2D.Runtime.dll
+
 
 Now youre ready to start coding your mod.
 
