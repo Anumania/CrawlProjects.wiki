@@ -20,11 +20,15 @@ from /BepInEx/plugins/CrawlAPI/:
     MMHOOK_Assembly-CSharp.dll
 from /Crawl_Data/Managed/:
     Assembly-CSharp.dll
-
+    UnityEngine.dll
+    ex2D.Runtime.dll
 
 Now youre ready to start coding your mod.
 
 add `using BepInEx` to the top of your script.
+add `using CrawlAPI` to the top of your script.
 
 add `[BepInPlugin("org.anumania.plugins.yourmod", "ExampleMod", "1.0.0.0")]` above your `public class`
+
+if you want to make your own deity to add your monsters (or existing monsters), make a new custom deity by using 
 
