@@ -1,11 +1,15 @@
 Open your installation of Visual Studio.
 
+
 Start a new project, and select "Class Library (.NET Framework) by using the search bar"
+
 
 Name the solution whatever you want, but target .NET Framework 3.5.
 If you dont have the .NET framework, install it from microsoft's site.
 
+
 Once youre in, rename your class to whatever you want.
+
 
 Right click "references" on the right bar and select "Add Reference"
 hit browse and add references to
@@ -17,7 +21,10 @@ from /BepInEx/plugins/CrawlAPI/:
 from /Crawl_Data/Managed/:
     Assembly-CSharp.dll
 
+
 Now youre ready to start coding your mod.
+
 add `using BepInEx` to the top of your script.
+
 add `[BepInPlugin("org.anumania.plugins.yourmod", "ExampleMod", "1.0.0.0")]` above your `public class`
 
