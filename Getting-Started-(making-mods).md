@@ -35,35 +35,46 @@ add `[BepInPlugin("org.yourname.plugins.yourmod", "ExampleMod", "1.0.0.0")]` abo
 
 remove the default method and replace it with 
 
-`void Awake(){
+```c#
+void Awake(){
 
 }
-`
+```
 
 which will call when the game is starting up
 
 
 if you want to make your own deity to add your monsters (or existing monsters), make a new custom deity by using 
 
-`CustomDeity myCustomDeity = new CustomDeity();`
+```c#
+CustomDeity myCustomDeity = new CustomDeity();
+```
 
 This creates an entirely blank deity with nothing in it, lets change that by 
 
-`myCustomDeity.SetToDefaults()`
+```c#
+myCustomDeity.SetToDefaults();
+```
 
-which turns your deity into a copy of the first deity.
+which turns your deity into a copy of the first deity in the game.
 
 from here, you can change its display name, description, just by changing the m_ variables found inside it.
 
-`myCustomDeity.m_name = "Greg";`
+```c#
+myCustomDeity.m_name = "Greg";
+```
 
 Next, you want to add your own custom monsters. To do this, make a new custom monster using 
 
-`CustomMonster myCustomMonster = new CustomMonster()`
+```c#
+CustomMonster myCustomMonster = new CustomMonster();
+```
 
 we'll do the same thing to set it to some known working values
 
-`myCustomMonster.SetToDefaults()`
+```c#
+myCustomMonster.SetToDefaults();
+```
 
 this sets our monster to function and look like a ghoul, but it has all of its evolves set to gnomes.
 
@@ -71,18 +82,24 @@ editing monster values is a lot more complicated, but you can pretty easily chan
 
 Next, we need to add our monster to one of 3 monster slots that every deity has. the game randomly picks between these when you turn into a monster.
 
-`myCustomDeity.AddMonster(myCustomMonster,0);`
+```c#
+myCustomDeity.AddMonster(myCustomMonster,0);
+```
 
 The number at the end is the slot that you are adding your monster to.
 
 This also works on deities already in the game, so you can call
 
-`SystemDeity.GetDeity(3).AddMonster(myCustomMonster,0);`
+```c#
+SystemDeity.GetDeity(3).AddMonster(myCustomMonster,0);
+```
 
 which will override existing monster slots.
 
 last but not least, we need to add our deity to the selection menu. (you dont need to do this if youre adding directly to a deity ingame)
 
-`DeityAPI.AddDeity(myCustomDeity)`
+```c#
+DeityAPI.AddDeity(myCustomDeity);
+```
 
 
