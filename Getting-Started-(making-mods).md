@@ -33,6 +33,11 @@ add `using CrawlAPI` to the top of your script.
 
 add `[BepInPlugin("org.yourname.plugins.yourmod", "ExampleMod", "1.0.0.0")]` above your `public class`
 
+add `:BaseUnityPlugin` to the end of your public class, for me, that looks like
+```c#
+public class ExampleMod : BaseUnityPlugin
+```
+
 remove the default method and replace it with 
 
 ```c#
@@ -102,4 +107,6 @@ last but not least, we need to add our deity to the selection menu. (you dont ne
 DeityAPI.AddDeity(myCustomDeity);
 ```
 
+build your plugin using ctrl+b, make a new folder called whatever in Crawl/BepInEx/plugins/, then drop your dlls in that folder.
 
+start up your game 
