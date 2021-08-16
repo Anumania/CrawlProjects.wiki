@@ -4,7 +4,7 @@ Open your installation of Visual Studio.
 Start a new project, and select "Class Library (.NET Framework) by using the search bar"
 
 
-Name the solution whatever you want, but target the most recent version of the .NET framework, for me, thats 4.7.2
+Name the solution whatever you want, but target version 3.5
 If you dont have the .NET framework, install it from microsoft's site.
 
 
